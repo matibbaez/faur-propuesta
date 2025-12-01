@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", sans-serif;
+  --font-serif: "Merriweather", serif;
+
+  /* PALETA PAULA FAUR (Rose & Slate) */
+  --color-brand-dark: #be123c; /* Rose 700 - Magenta Profundo */
+  --color-brand-primary: #9f1239; /* Rose 800 */
+  --color-brand-light: #fff1f2; /* Rose 50 - Fondo suave */
+  
+  --color-accent: #fbbf24; /* Amber 400 - Detalles dorados */
+  
+  --color-text-main: #1e293b; /* Slate 800 */
+}
